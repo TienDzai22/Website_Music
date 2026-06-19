@@ -1,0 +1,75 @@
+body {
+    background-color: #fff;
+}
+
+#auth {
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+#auth #auth-right {
+    height: 100%;
+    background: url(../../images/bg/4853433.jpg), linear-gradient(90deg, #2d499d, #3f5491);
+    display: flex;  /* Sử dụng Flexbox */
+    justify-content: center;  /* Căn giữa theo chiều ngang */
+    align-items: center;  /* Căn giữa theo chiều dọc */
+}
+
+#auth #auth-left {
+    padding: 5rem 8rem;
+}
+
+#auth #auth-left .auth-title {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+#auth #auth-left .auth-subtitle {
+    font-size: 1.7rem;
+    line-height: 2.5rem;
+    color: #a8aebb;
+}
+
+#auth #auth-left .auth-logo {
+    margin-bottom: 7rem;
+}
+
+#auth #auth-left .auth-logo img {
+    height: 2rem;
+}
+
+@media screen and (max-width:767px) {
+    #auth #auth-left {
+        padding: 5rem;
+    }
+}
+
+.typing-wrapper {
+    text-align: center;  
+    margin-bottom: 400px;
+}
+
+:root {
+    --primary-color: yellow;
+    --highlight-color: white;
+}
+
+.typing-wrapper p {
+    color: var(--primary-color);
+    font-size: 70px;
+    font-weight: bold;
+    text-shadow: 0 0 10px var(--highlight-color);
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 2s steps(30, end) forwards;
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    100% {
+        width: 100%;
+    }
+}
